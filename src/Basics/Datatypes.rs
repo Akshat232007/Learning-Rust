@@ -29,4 +29,19 @@ fn main() {
     // Its range is -2,147,483,648 to 2,147,483,647.
 
     println!("{b}");
-}   
+
+    //Floating point Data Type :
+    //Floating point is a number with decimal points (ex :- 87.768), All floating types are signed.
+    //In rust we can store floating point numbers with f32 & f64, which are 32 bits & 64 bits in size.
+    //The default type is f64 because modern cpus, its speed is same as f32 but is capable of more precision.
+
+    let c : f32 = 23.868;
+
+    let d : f64 = 689.468;
+
+    println!("{c}");
+    println!("{d}");
+
+
+
+}
